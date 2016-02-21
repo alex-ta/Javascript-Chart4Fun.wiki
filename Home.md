@@ -17,7 +17,7 @@ Creating the Chart:
 `data.add(1,7,7);`
 `data.add(1,9,2);`
 `data.add(1,40,2);`
-`data.legendSize = 20;`
+//`data.legendSize = 20;`
 `var chart = new Chart(conf,data);`
 `chart.draw();`
 `chart.drawLegend();`
